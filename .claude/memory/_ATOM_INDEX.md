@@ -21,3 +21,4 @@
 | crawlertool-路徑常數與-chip-analysis-資料集 | memory/shared/crawlertool-路徑常數與-chip-analysis-資料集.md | define.py, MARGIN_PATH_FMT, DAILY_PRICE_FMT, StockResource 路徑, chip_analysis.py, legal_person dataset, freshness audit, CrawlerTool 路徑 | global |
 | crawlertool-repo-patrol-巡檢規則與籌碼分析指令 | memory/shared/crawlertool-repo-patrol-巡檢規則與籌碼分析指令.md | repo-patrol, patrol-state.md, silent-no-change, 巡檢 cron 18:40, S0-S3 報告, chip_analysis.py --date | global |
 | patrol-state | memory/shared/patrol-state.md | patrol-state, 巡檢基準 | global |
+| stock-data-pipeline | memory/stock-data-pipeline.md | StockResource, DuckDB, Parquet, legal_person, 三大法人, T86, query_stock_data, stock.duckdb | shared |

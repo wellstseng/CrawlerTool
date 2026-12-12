@@ -217,6 +217,21 @@
         "巡檢基準"
       ],
       "scope": "global"
+    },
+    {
+      "name": "stock-data-pipeline",
+      "path": "memory/stock-data-pipeline.md",
+      "triggers": [
+        "StockResource",
+        "DuckDB",
+        "Parquet",
+        "legal_person",
+        "三大法人",
+        "T86",
+        "query_stock_data",
+        "stock.duckdb"
+      ],
+      "scope": "shared"
     }
   ]
 }

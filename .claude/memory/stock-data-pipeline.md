@@ -4,6 +4,7 @@
 - Last-updated: 2026-06-10
 - Scope: CrawlerTool / StockResource
 - Source: unknown 2026-06-10（原對話已逾保留期）
+- Trigger: StockResource, DuckDB, Parquet, legal_person, 三大法人, T86, query_stock_data, stock.duckdb
 
 ## 知識
 
